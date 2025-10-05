@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Customer Survey - Murach's Java Servlets and JSP</title>
+        <link rel="stylesheet" href="styles/main.css">
+        <link rel="icon" type="image/x-icon" href="images/murachlogo.jpg">
+    </head>
+    <body>
+        <form action="survey" method="post">
+            <h1>Customer Survey</h1>
+            <p>If you have a moment, we'd appreciate it if you would fill out this survey to help us serve you better.</p>
+            
+            <h2>Your Information</h2>
+            <div class="input-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+            </div>
+
+            <h2>How did you hear about us?</h2>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="heardFrom" value="Search Engine">
+                    Search engine (Google, Bing, etc.)
+                </label>
+                <label>
+                    <input type="radio" name="heardFrom" value="Friend">
+                    Word of mouth (Friend, colleague)
+                </label>
+                <label>
+                    <input type="radio" name="heardFrom" value="Other">
+                    Other (Social media, advertisement, etc.)
+                </label>
+            </div>
+
+            <h2>Newsletter Subscription</h2>
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" name="wantsUpdates" checked>
+                    YES, I'd like to receive announcements about new products and special offers!
+                </label>
+            </div>
+
+            <div class="input-group">
+                <label for="contactVia">Please contact me by:</label>
+                <select id="contactVia" name="contactVia">
+                    <option value="Both" selected>Email or Postal mail</option>
+                    <option value="Email">Email only</option>
+                    <option value="Postal Mail">Postal mail only</option>
+                </select>
+            </div>
+
+            <input type="submit" value="Submit Survey">
+        </form>
+    </body>
+</html>

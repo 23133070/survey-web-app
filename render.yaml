@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: survey-app
+    env: java
+    plan: free
+    buildCommand: mvn clean package
+    startCommand: java -Dserver.port=$PORT -jar target/survey-app.war
+    healthCheckPath: /
+    envVars:
+      - key: JAVA_TOOL_OPTIONS
+        value: -Xmx300m -Xss512k -XX:CICompilerCount=2
+      - key: MAVEN_OPTS 
+        value: -Xmx300m
